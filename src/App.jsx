@@ -32,7 +32,7 @@ export default function App() {
         <PacGame />
       </main>
 
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+      <section id="ghosts" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-6">
         <h2 className="text-3xl sm:text-4xl font-bold text-center mb-8">Meet the ghosts</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {GHOSTS.map(([name,color,desc]) => (
@@ -53,7 +53,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+      <section id="team" className="max-w-6xl mx-auto px-4 sm:px-6 pb-20 scroll-mt-6">
         <h2 className="text-3xl sm:text-4xl font-bold text-center">Built by the team</h2>
         <p className="text-white/50 text-center mt-3 max-w-2xl mx-auto">Originally a C++ / OpenGL Computer Graphics course project at Benha University — DDA &amp; Bresenham lines, midpoint circles and transformations. This web version keeps the same four parts:</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
