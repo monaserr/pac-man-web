@@ -1,0 +1,9 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+* { font-family:'Space Grotesk','Inter',system-ui,sans-serif; }
+body{background:#050510;color:#fff;overflow-x:hidden}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.reveal{animation:fadeUp .8s ease both}
+.blink{animation:blink 1.1s steps(1) infinite}
+.neon{text-shadow:0 0 12px rgba(250,204,21,.85),0 0 42px rgba(250,204,21,.4)}
+canvas{touch-action:none}
